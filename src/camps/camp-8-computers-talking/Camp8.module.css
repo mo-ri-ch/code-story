@@ -1,0 +1,83 @@
+.back {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  padding: 0;
+  margin-bottom: var(--space-4);
+}
+
+.intro {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.beat {
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.questionChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.chip,
+.chipSelected {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-border);
+}
+
+.chipSelected {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+}
+
+.networkMap {
+  margin-bottom: var(--space-3);
+}
+
+.networkStep {
+  font-weight: 600;
+}
+
+.responseCard {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  width: fit-content;
+}
+
+.responseCard code {
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+.sendForm {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.nameLabel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-weight: 600;
+}
+
+.nameLabel input {
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  font-size: var(--font-size-base);
+}
+
+.leaderboard {
+  margin: 0 0 var(--space-3);
+  padding-left: 1.5rem;
+}

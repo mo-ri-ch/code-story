@@ -1,0 +1,101 @@
+.back {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  padding: 0;
+  margin-bottom: var(--space-4);
+}
+
+.beat {
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+  max-width: 34rem;
+}
+
+.roots {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.rootCard {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-camp-complete);
+  color: var(--color-white);
+  font-weight: 600;
+}
+
+.generations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.generation {
+  flex: 1;
+  min-width: 12rem;
+}
+
+.generationButton {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: var(--space-2);
+}
+
+.generationLabel {
+  font-weight: 700;
+}
+
+.generationEra {
+  font-size: var(--font-size-sm);
+  opacity: 0.85;
+}
+
+.placedList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-height: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.feedback {
+  color: var(--color-danger);
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.callout {
+  padding: var(--space-3);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  max-width: 30rem;
+  margin-bottom: var(--space-3);
+}
+
+.pool {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.card,
+.cardSelected {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-border);
+}
+
+.cardSelected {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+}

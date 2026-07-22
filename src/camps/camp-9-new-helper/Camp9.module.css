@@ -1,0 +1,91 @@
+.back {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  padding: 0;
+  margin-bottom: var(--space-4);
+}
+
+.intro {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.beat {
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.sandwichList {
+  max-height: 10rem;
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-3) var(--space-3) 2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  font-family: ui-monospace, Consolas, monospace;
+  margin-bottom: var(--space-4);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.requestLabel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+  max-width: 30rem;
+}
+
+.requestInput {
+  font: inherit;
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  resize: vertical;
+}
+
+.code {
+  font-family: ui-monospace, Consolas, monospace;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  margin-bottom: var(--space-3);
+  width: fit-content;
+  white-space: pre-wrap;
+}
+
+.output {
+  font-family: ui-monospace, Consolas, monospace;
+  margin-bottom: var(--space-3);
+}
+
+.checkPrompt {
+  font-weight: 700;
+  max-width: 34rem;
+  margin-bottom: var(--space-3);
+}
+
+.verdictButtons {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.verdictChosen {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.feedback {
+  font-weight: 600;
+  max-width: 34rem;
+  margin-bottom: var(--space-3);
+}

@@ -1,0 +1,121 @@
+.layout {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+}
+
+.heading {
+  margin: 0 0 var(--space-4);
+}
+
+.path {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.node {
+  display: flex;
+}
+
+@media (min-width: 768px) {
+  /* Zigzag "mountain path" feel on wider screens. */
+  .node:nth-child(even) {
+    justify-content: flex-end;
+  }
+}
+
+.nodeButtonComplete,
+.nodeButtonAvailable,
+.nodeButtonLocked {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  max-width: 24rem;
+  text-align: left;
+  border-radius: var(--radius-lg);
+  padding: var(--space-3) var(--space-4);
+}
+
+.nodeButtonAvailable {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-primary-contrast);
+}
+
+.nodeButtonComplete {
+  background: var(--color-camp-complete);
+  border-color: var(--color-camp-complete);
+  color: var(--color-white);
+}
+
+.nodeButtonLocked {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-camp-locked);
+}
+
+.nodeIcon {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  background: rgb(255 255 255 / 0.25);
+}
+
+.nodeLabel {
+  display: flex;
+  flex-direction: column;
+}
+
+.nodeEra {
+  font-size: var(--font-size-sm);
+  /* No opacity reduction: on the colored (available/complete) fills, even
+     0.85 opacity white drops small text below the 4.5:1 WCAG AA minimum. */
+}
+
+.nodeTitle {
+  font-weight: 600;
+}
+
+.sidebar {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    width: 14rem;
+    position: sticky;
+    top: var(--space-4);
+  }
+}
+
+.progressSummary {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin: 0;
+}

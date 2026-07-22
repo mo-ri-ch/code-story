@@ -1,0 +1,92 @@
+.back {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  padding: 0;
+  margin-bottom: var(--space-4);
+}
+
+.intro {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.beat {
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.workspace {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+  align-items: flex-start;
+}
+
+.controls {
+  flex: 1;
+  min-width: 16rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.translation {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.translationLabel {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.translationValue {
+  margin: var(--space-1) 0 0;
+  font-family: ui-monospace, Consolas, monospace;
+  font-weight: 600;
+}
+
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.program {
+  margin: 0;
+  padding-left: 1.25rem;
+  min-height: 2rem;
+}
+
+.programEmpty {
+  list-style: none;
+  margin-left: -1.25rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.feedback {
+  color: var(--color-danger);
+  font-weight: 600;
+  margin: 0;
+}
+
+.programActions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.sandwichList {
+  max-height: 12rem;
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-3) var(--space-3) 2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  font-family: ui-monospace, Consolas, monospace;
+  margin-bottom: var(--space-4);
+}

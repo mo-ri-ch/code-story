@@ -1,0 +1,103 @@
+.back {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  padding: 0;
+  margin-bottom: var(--space-4);
+}
+
+.intro {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.beat {
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.sliders {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: 24rem;
+  margin-bottom: var(--space-4);
+}
+
+.sliderRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.sliderLabel {
+  width: 4rem;
+  flex: none;
+  font-weight: 600;
+}
+
+.formula {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: var(--font-size-md);
+  margin-bottom: var(--space-4);
+}
+
+.pipeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.stage {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.stageLabel {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.code {
+  margin: 0;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: var(--font-size-sm);
+  white-space: pre-wrap;
+}
+
+.result {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-success);
+  margin: 0;
+}
+
+.meter {
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.quizOptions {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.quizCorrect {
+  background: var(--color-success-fill);
+  border-color: var(--color-success-fill);
+}
+
+.quizIncorrect {
+  background: var(--color-danger-fill);
+  border-color: var(--color-danger-fill);
+}
+
+.feedback {
+  margin-bottom: var(--space-3);
+  font-weight: 600;
+}

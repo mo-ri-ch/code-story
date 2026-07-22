@@ -1,0 +1,30 @@
+.tower {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 2px;
+  width: 100%;
+  max-width: 14rem;
+}
+
+.blockBuilt,
+.blockPending {
+  height: var(--space-6);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.blockBuilt {
+  background: var(--color-camp-complete);
+  color: var(--color-white);
+  transition: transform var(--duration-base) ease;
+}
+
+.blockPending {
+  height: var(--space-2);
+  background: var(--color-border);
+  opacity: 0.5;
+}

@@ -1,0 +1,54 @@
+.back {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  padding: 0;
+  margin-bottom: var(--space-4);
+}
+
+.intro {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.beat {
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.cardList {
+  list-style: decimal;
+  margin: 0 0 var(--space-3);
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: 34rem;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.cardText {
+  flex: 1;
+}
+
+.cardControls {
+  display: flex;
+  gap: var(--space-1);
+  flex: none;
+}
+
+.feedback {
+  color: var(--color-danger);
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}

@@ -1,0 +1,112 @@
+/*
+  Design tokens for Code Story.
+  Palette is the Okabe-Ito qualitative set — verified distinguishable under
+  protanopia, deuteranopia, and tritanopia. Don't add new hues without
+  re-checking with a simulator (see tasks/00-project-setup.md).
+*/
+:root {
+  /* Okabe-Ito palette */
+  --color-black: #000000;
+  --color-orange: #e69f00;
+  --color-sky-blue: #56b4e9;
+  --color-bluish-green: #009e73;
+  --color-yellow: #f0e442;
+  --color-blue: #0072b2;
+  --color-vermillion: #d55e00;
+  --color-reddish-purple: #cc79a7;
+  --color-white: #ffffff;
+
+  /* Semantic colors (light theme) */
+  --color-bg: #fafaf8;
+  --color-surface: var(--color-white);
+  --color-text: #1a1a1a;
+  --color-text-muted: #555555;
+  --color-border: #d9d9d4;
+
+  --color-primary: var(--color-blue);
+  --color-primary-contrast: var(--color-white);
+  --color-accent: var(--color-orange);
+  --color-warning: var(--color-orange);
+
+  /* Text colors, shown on --color-bg/--color-surface. Darker than the raw
+     Okabe-Ito bluish-green/vermillion (which stay as defined above for
+     decorative/focus-ring use) — the raw hues only reach ~3.4:1 / ~3.9:1
+     against a light background, short of WCAG AA's 4.5:1. Re-tuned per
+     theme in the dark-mode block below, since a light-mode-safe dark shade
+     disappears against a dark background. */
+  --color-success: #00805d;
+  --color-danger: #b34e00;
+
+  /* Fill colors for a colored button/badge with WHITE text on top (e.g. a
+     quiz answer marked right/wrong). Contrast here is against white, not
+     against the page background, so — unlike --color-success/--color-danger
+     above — these must NOT flip with theme. */
+  --color-success-fill: #00805d;
+  --color-danger-fill: #b34e00;
+
+  /* Must stay >=4.5:1 against --color-surface in both themes (WCAG AA) —
+     reuse --color-text-muted rather than a separate under-contrast grey. */
+  --color-camp-locked: var(--color-text-muted);
+  --color-camp-available: var(--color-blue);
+  --color-camp-complete: var(--color-success-fill);
+
+  --color-focus-ring: var(--color-vermillion);
+
+  /* Type scale (major third-ish, kid-readable) */
+  --font-family-base: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-md: 1.25rem;
+  --font-size-lg: 1.75rem;
+  --font-size-xl: 2.25rem;
+  --line-height-base: 1.5;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Breakpoints (referenced in comments; media queries can't read custom
+     properties, kept here for a single source of truth in docs/tools) */
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1024px;
+
+  /* Motion: 1 when motion is safe, 0 when the user prefers reduced motion.
+     Components multiply durations/transforms by this instead of branching. */
+  --motion-safe: 1;
+  --duration-fast: 150ms;
+  --duration-base: 300ms;
+  --duration-slow: 600ms;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #14161a;
+    --color-surface: #1e2126;
+    --color-text: #f2f2f0;
+    --color-text-muted: #b8b8b2;
+    --color-border: #33363c;
+    /* Lighter than the light-mode values — dark text reads fine on a light
+       page but disappears on a dark one. Still >=4.5:1 against --color-surface. */
+    --color-success: #33c99a;
+    --color-danger: #ff7a33;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-safe: 0;
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}
